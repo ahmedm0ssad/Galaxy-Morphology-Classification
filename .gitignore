@@ -1,0 +1,19 @@
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Datasets (downloaded by notebooks)
+*.h5
+Galaxy10*
+
+# Models / checkpoints
+*.hdf5
+*.weights.*
+checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
