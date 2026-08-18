@@ -1,5 +1,10 @@
 # Galaxy Morphology Classification
 
+[![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/)
+[![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)](https://www.tensorflow.org/)
+[![Keras](https://img.shields.io/badge/Keras-D00000?style=flat&logo=keras&logoColor=white)](https://keras.io/)
+[![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)](https://jupyter.org/)
+
 Transfer-learning system that classifies **galaxy morphological types** from the **Galaxy10_DECals** dataset using **ResNet50V2** and **ResNet101V2** convolutional backbones. Built for the **Deep Learning (DSAI 308)** course project, trained on a Kaggle **NVIDIA Tesla T4 GPU**.
 
 ## Overview
@@ -47,3 +52,6 @@ The dataset (~2 GB) is fetched automatically by the notebooks.
 ## Author
 
 **Ahmed Mossad** — Data Science & AI, Zewail City
+
+- GitHub: [@ahmedm0ssad](https://github.com/ahmedm0ssad)
+- LinkedIn: [Ahmed Mossad](https://linkedin.com/in/ahmed-mossad-4528202b2)
